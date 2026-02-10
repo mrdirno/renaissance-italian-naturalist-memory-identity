@@ -1,0 +1,72 @@
+{
+  "book_id": "renaissance-italian-naturalist-memory-identity",
+  "title": "The Contained Fire",
+  "tagline": "A young man's act of transgression forces him to confront the lies of his past and the fragile truth of his own identity in a world obsessed with order.",
+  "target_words": 68555,
+  "actual_words": 68555,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Betrayal of Nature",
+    "The Architecture of Memory",
+    "The Violence of Order",
+    "The Self as Artifact"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Wolf in the Duke's Wood",
+      "words": 6232
+    },
+    {
+      "ch": 2,
+      "title": "A Verdict Dressed as an Offer",
+      "words": 6232
+    },
+    {
+      "ch": 3,
+      "title": "The Corpse and Its Perfect Twin",
+      "words": 6232
+    },
+    {
+      "ch": 4,
+      "title": "To Draw What Is There",
+      "words": 6232
+    },
+    {
+      "ch": 5,
+      "title": "A Map That Was a Lie",
+      "words": 6232
+    },
+    {
+      "ch": 6,
+      "title": "The Garden Holds Its Breath",
+      "words": 6232
+    },
+    {
+      "ch": 7,
+      "title": "The Prison of Paper and Dust",
+      "words": 6232
+    },
+    {
+      "ch": 8,
+      "title": "The Scent of Sage and Iron",
+      "words": 6232
+    },
+    {
+      "ch": 9,
+      "title": "A Steward of Dust",
+      "words": 6232
+    },
+    {
+      "ch": 10,
+      "title": "The Weight of Sameness",
+      "words": 6232
+    },
+    {
+      "ch": 11,
+      "title": "The Contained Fire",
+      "words": 6232
+    }
+  ]
+}
